@@ -1,0 +1,27 @@
+{
+  "name": "PDFマトメ｜PDFの結合・並べかえ・ページ番号",
+  "short_name": "PDFマトメ",
+  "description": "いくつものPDFと写真を1つのPDFに。ページの並べかえ、回転、いらないページを抜く、白紙を入れる、ページ番号をつける、2ページを1枚に並べる、中とじ小冊子の面つけまで、ネットにつながなくても使えます。ファイルはこの端末の中だけで処理し、ど",
+  "id": "/pdf-matome/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#b91c1c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
